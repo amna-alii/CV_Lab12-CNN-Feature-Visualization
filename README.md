@@ -1,5 +1,5 @@
 # CV_Lab12-CNN-Feature-Visualization
-# CNN Feature Visualization, Parameter Audit & Critical Analysis
+## CNN Feature Visualization, Parameter Audit & Critical Analysis
 
 **Course:** Deep Learning & Computer Vision, Practical Laboratory Assignment
 **Author:** Amna Ali (FA23-BAI-060)
